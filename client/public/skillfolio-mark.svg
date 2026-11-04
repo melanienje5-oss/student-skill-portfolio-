@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Skillfolio folio mark">
+  <path fill="#D63C35" d="M7 7h39l11 11v39H7z"/>
+  <path fill="#F5F3EE" d="M46 7v11h11z"/>
+  <path fill="#F5F3EE" d="M17 36h6v13h-6zm11-8h6v21h-6zm11 4h6v17h-6z"/>
+  <path fill="#171717" d="M7 53h50v4H7z" opacity=".15"/>
+</svg>
