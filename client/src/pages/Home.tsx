@@ -4,9 +4,9 @@ import Brand from "@/components/Brand";
 import { trpc } from "@/lib/trpc";
 
 const projects = [
-  { number: "01", title: "Campus routes, reimagined.", tag: "PRODUCT DESIGN", image: "/manus-storage/async-images/WMzSwLbHbrzLxx4A1txofU/image-2.webp", className: "preview-route" },
-  { number: "02", title: "A more thoughtful campus.", tag: "DATA & CLIMATE", image: "/manus-storage/async-images/WMzSwLbHbrzLxx4A1txofU/image-3.webp", className: "preview-sustain" },
-  { number: "03", title: "Culture, in a new edition.", tag: "VISUAL DESIGN", image: "/manus-storage/async-images/WMzSwLbHbrzLxx4A1txofU/image-4.webp", className: "preview-editorial" },
+  { number: "01", title: "Campus routes, reimagined.", tag: "PRODUCT DESIGN", image: "/images/portfolio/sample-campus-routes.webp", className: "preview-route" },
+  { number: "02", title: "A more thoughtful campus.", tag: "DATA & CLIMATE", image: "/images/portfolio/sample-campus-climate.webp", className: "preview-sustain" },
+  { number: "03", title: "Culture, in a new edition.", tag: "VISUAL DESIGN", image: "/images/portfolio/sample-cultural-editorial.webp", className: "preview-editorial" },
 ];
 
 export default function Home() {
@@ -42,7 +42,7 @@ export default function Home() {
             <div className="hero-note"><span className="avatars"><i>AL</i><i>JM</i><i>RK</i></span><span>A clearer picture of what you can do.</span></div>
           </div>
           <div className="hero-visual">
-            <div className="hero-frame"><img src="/manus-storage/async-images/WMzSwLbHbrzLxx4A1txofU/image-1.webp" alt="A university student building a portfolio on a laptop in a modern learning studio" /></div>
+            <div className="hero-frame"><img src="/images/portfolio/hero-student.webp" alt="A university student building a portfolio on a laptop in a modern learning studio" /></div>
             <div className="image-index"><span>FIELD NOTE 001</span><span>UNIVERSITY / EVERYWHERE</span></div>
             <div className="floating-portfolio-card">
               <div className="floating-top"><span className="mini-symbol">sf</span><span>STUDENT PORTFOLIO <span className="live-dot" /></span></div>

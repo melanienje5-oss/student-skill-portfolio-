@@ -36,4 +36,8 @@ Login and registration do not currently have rate-limiting or comparable abuse c
 
 ## Environment limitation
 
-The generated hero and sample project art use stable, platform-managed `/manus-storage/...` paths. The WebDev Preview/published host resolves this reserved path. Direct development-port requests bypass the platform proxy, so those generated visuals are not expected to resolve on a plain localhost browser. Local application routes and `/uploads/` fallback behavior were exercised independently.
+At the time of this test run (2026-11-04), the generated hero and sample project art used stable, platform-managed image paths. The WebDev Preview/published host resolved them; direct development-port requests bypassed the platform proxy. Local application routes and the `/uploads/` fallback were exercised independently.
+
+## Bundled-artwork follow-up (2026-12-18)
+
+The four built-in landing-page and sample portfolio images are now bundled in `client/public/images/portfolio/` and referenced by local `/images/portfolio/...` URLs. TypeScript diagnostics and the production build passed after this change, and each of the four image URLs returned HTTP 200 with `image/webp` content from the running development server. Student-uploaded media remains user data: Preview/production can use durable platform storage, while local demonstrations use the `/uploads/` fallback; these dynamic uploads are not bundled into the repository.

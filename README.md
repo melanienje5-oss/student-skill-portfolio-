@@ -17,6 +17,7 @@
 - Editable profile and public-contact visibility; skills, projects, certificates and achievements with server-validated, owner-scoped create/read/update/delete operations.
 - Private portfolio preview; anonymous public pages and Explore results include only published portfolios. Unpublishing makes the public route unavailable.
 - Upload replacement for profile images, project thumbnails and certificate documents. The home-page preview uses original generated portfolio artwork.
+- All built-in landing-page and sample portfolio artwork is bundled under `client/public/images/portfolio/` and served from the project itself.
 
 ## Source layout
 
@@ -77,7 +78,7 @@ Prerequisites: Node.js 20 or later, pnpm 10, and a running local MySQL/MariaDB s
 
    Open `http://localhost:3000` and create a student account. Local uploads are stored beneath `uploads/` (ignored by Git); use persistent disk if you need to keep those uploads between machines.
 
-**Managed artwork note:** Generated hero and sample project images use stable `/manus-storage/...` paths. Manus Cloud Preview and published hosting resolve that reserved path. A direct localhost development port bypasses the platform storage proxy, so those generated images may not resolve in a plain local-browser session; local user uploads under `/uploads/` are served normally. The hosted Preview is the source for reviewing the original generated visuals.
+**Bundled artwork note:** The landing-page hero and three sample project images are committed WebP assets under `client/public/images/portfolio/`. They are served locally by the app and do not require the Manus storage gateway. Student-uploaded profile images, project thumbnails and certificate documents remain user data: Preview/production can use durable platform storage, while local demonstrations use the `/uploads/` fallback. Dynamic uploads are therefore not bundled into the source tree.
 
 Use `pnpm db:push` only after intentionally changing the Drizzle schema; review and commit the generated migration before applying it. Hosted development and production share the project's provisioned database. Do not seed test accounts into it; the smoke test below refuses non-local database hosts.
 
